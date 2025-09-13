@@ -1,0 +1,15 @@
+.main{
+    background-color: rgb(170, 57, 57);
+    width: 20%;
+    margin-left: 40%;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 30px;
+}
+button{
+    text-align:center ;
+    margin-left: 100px;
+}
+.head{
+    text-align: center;
+}
